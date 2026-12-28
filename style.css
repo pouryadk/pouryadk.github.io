@@ -48,3 +48,8 @@ dd{margin:2px 0 0;color:var(--soft)}
 .rec{background:light-dark(#eef1f5,#171c25)}
 .val{background:var(--amber);color:#111418;font-size:22px;font-weight:800;line-height:1.2;padding:14px 18px;border-radius:10px;text-wrap:balance}
 .val span{display:block;font-size:15px;font-weight:700;margin-bottom:4px}
+.est{border:2px dashed #a9c3ff;border-radius:10px;padding:14px 18px;font-size:16px}
+.est span{display:block;font-size:15px;color:#dbe6ff}
+.est strong{font-size:18px}
+.note{margin-top:36px;color:#dbe6ff;font-size:16px}
+@media print{.est span,.note{color:#444}}
