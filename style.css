@@ -46,3 +46,5 @@ dd{margin:2px 0 0;color:var(--soft)}
 .work ol li{margin:0;position:relative;padding:6px 14px;border-radius:99px;background:#fff;color:#0a2a75;font-size:15px;font-weight:700}
 .work ol li:not(:last-child)::after{content:"→";position:absolute;right:-22px;color:#fff}
 .rec{background:light-dark(#eef1f5,#171c25)}
+.val{background:var(--amber);color:#111418;font-size:22px;font-weight:800;line-height:1.2;padding:14px 18px;border-radius:10px;text-wrap:balance}
+.val span{display:block;font-size:15px;font-weight:700;margin-bottom:4px}
