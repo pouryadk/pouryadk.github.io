@@ -23,6 +23,7 @@ a{color:var(--blue)}
 .dark{color-scheme:dark;--ink:#eef2f7;--soft:#b4bfce;--rule:#2f3a4b;--blue:#9dbbff;background:#111a29;color:var(--ink)}
 .hero .in{display:grid;grid-template-columns:1.25fr 1fr;gap:64px;align-items:center}
 .hero p{font-size:19px;color:var(--soft);margin-top:22px}
+.hero .tag{margin-top:14px;font-size:21px;font-weight:700;line-height:1.35;color:var(--blue)}
 .hero svg{width:100%;max-width:440px;height:auto;display:block;justify-self:end}
 svg text{fill:var(--ink);font-family:inherit}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
