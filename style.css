@@ -86,6 +86,10 @@ dd{margin:2px 0 0;color:var(--soft)}
 .who{font-size:15px;font-weight:600;color:var(--soft)}
 .exh{font-size:24px;margin:52px 0 22px}
 #ai .two p{margin:8px 0 0}
+.quotes{gap:44px 56px}
+figure{margin:0;padding-top:20px;border-top:3px solid var(--blue)}
+blockquote{margin:0;font-size:18px;line-height:1.55}
+figcaption{margin-top:14px;font-size:16px;font-weight:600;color:var(--soft)}
 @media(max-width:1180px){.pipe{grid-template-columns:1fr 1fr;row-gap:32px}.s1 .node::before,.s1 .node i{right:0}.data{height:auto;min-height:150px}}
 @media(max-width:800px){.steps{grid-template-columns:1fr 1fr}nav{position:static}nav strong{width:100%;margin:0}html{scroll-padding-top:16px}.hero .in,.two,.case{grid-template-columns:1fr}.hero .in{gap:40px}.hero svg{justify-self:start}}
 @media(max-width:640px){.steps{grid-template-columns:1fr}.pipe{grid-template-columns:1fr}.pipe .node::before,.pipe .node i{right:0}.data{min-height:0}
